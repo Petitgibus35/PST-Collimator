@@ -1,0 +1,77 @@
+{
+  "format": "directions_vis_v1",
+  "description": "Direction du mouvement produit par chaque vis de collimation.",
+  "convention_rotation": "Sens horaire vu depuis la tete de la vis.",
+  "repere_image": {
+    "x_positif": "vers la droite",
+    "y_positif": "vers le bas"
+  },
+  "primaire": {
+    "vis": [
+      {
+        "id": "P_bas",
+        "position": "bas",
+        "angle_image_deg": 90.0,
+        "direction_horaire": {
+          "x": 0.975,
+          "y": 0.222
+        },
+        "effet_horaire": "principalement vers la droite"
+      },
+      {
+        "id": "P_gauche",
+        "position": "gauche",
+        "angle_image_deg": 210.0,
+        "direction_horaire": {
+          "x": 0.029,
+          "y": 1.0
+        },
+        "effet_horaire": "principalement vers le bas"
+      },
+      {
+        "id": "P_droite",
+        "position": "droite",
+        "angle_image_deg": 330.0,
+        "direction_horaire": {
+          "x": 0.278,
+          "y": -0.961
+        },
+        "effet_horaire": "principalement vers le haut"
+      }
+    ]
+  },
+  "secondaire": {
+    "vis": [
+      {
+        "id": "S_bas",
+        "position": "bas",
+        "angle_image_deg": 90.0,
+        "direction_horaire": {
+          "x": -0.659,
+          "y": -0.752
+        },
+        "effet_horaire": "vers la gauche et vers le haut"
+      },
+      {
+        "id": "S_gauche",
+        "position": "gauche",
+        "angle_image_deg": 210.0,
+        "direction_horaire": {
+          "x": 0.419,
+          "y": -0.908
+        },
+        "effet_horaire": "vers la droite et vers le haut"
+      },
+      {
+        "id": "S_droite",
+        "position": "droite",
+        "angle_image_deg": 330.0,
+        "direction_horaire": {
+          "x": -0.942,
+          "y": 0.335
+        },
+        "effet_horaire": "vers la gauche et vers le bas"
+      }
+    ]
+  }
+}
